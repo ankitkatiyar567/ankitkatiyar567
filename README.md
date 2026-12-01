@@ -46,31 +46,39 @@ flowchart LR
 
 </details>
 
-## 🧪 Projects
+## 🧪 Personal projects
 
-### ⭐ [Ihaaya](https://ankitkatiyar567.github.io/ihaaya/) · built at home
+### ⭐ [Ihaaya](https://ihaaya.kidsmemocuddle.com/) · built at home
 
 *Shine a little brighter every day.*
 
-🔗 **[ankitkatiyar567.github.io/ihaaya](https://ankitkatiyar567.github.io/ihaaya/)**
+🔗 **[ihaaya.kidsmemocuddle.com](https://ihaaya.kidsmemocuddle.com/)**
 
 <p align="center">
-  <a href="https://ankitkatiyar567.github.io/ihaaya/"><img src="https://raw.githubusercontent.com/ankitkatiyar567/ihaaya/main/screenshots/1-landing.png?v=3" width="145" alt="Logo and parent PIN" /></a>
-  <a href="https://ankitkatiyar567.github.io/ihaaya/"><img src="https://raw.githubusercontent.com/ankitkatiyar567/ihaaya/main/screenshots/2-chart.png?v=3" width="145" alt="The day's picture tasks" /></a>
-  <a href="https://ankitkatiyar567.github.io/ihaaya/"><img src="https://raw.githubusercontent.com/ankitkatiyar567/ihaaya/main/screenshots/3-report.png?v=3" width="145" alt="Friday report" /></a>
-  <a href="https://ankitkatiyar567.github.io/ihaaya/"><img src="https://raw.githubusercontent.com/ankitkatiyar567/ihaaya/main/screenshots/4-game-and-story.png?v=3" width="145" alt="Daily game and bedtime story" /></a>
+  <a href="https://ihaaya.kidsmemocuddle.com/"><img src="assets/ihaaya/1-landing.png" width="145" alt="Logo and parent PIN" /></a>
+  <a href="https://ihaaya.kidsmemocuddle.com/"><img src="assets/ihaaya/2-chart.png" width="145" alt="The day's picture tasks" /></a>
+  <a href="https://ihaaya.kidsmemocuddle.com/"><img src="assets/ihaaya/3-report.png" width="145" alt="Friday report" /></a>
+  <a href="https://ihaaya.kidsmemocuddle.com/"><img src="assets/ihaaya/4-game-and-story.png" width="145" alt="Daily game and bedtime story" /></a>
 </p>
 
-A picture star chart I built for my 5‑year‑old daughter. Every evening she rates her own day with ⭐ or ❌ on picture tasks (sleep, TV time, food, tidying up, kindness, how often she cried), a good day opens a 3‑minute mini game, and every night ends with a 7–10 minute bedtime story. Free, no sign‑up, works as a phone app and keeps the data on the phone.
+A picture star chart I built for my 5‑year‑old daughter. Every evening she rates her own day with ⭐ or ❌ on picture tasks (sleep, TV time, food, tidying up, kindness, how often she cried), a good day opens one of 22 small games (balloons, colours, shapes, copy the tune, find Teddy and more), and every night ends with a bedtime story: 370 gentle stories of its own in English and Finnish, read aloud by the phone. Free, no sign‑up, works as a phone app and keeps the data on the phone.
 
 **Why:** at this age kids get angry and stubborn, and scolding rarely works. Rating herself teaches her to be honest about her own day, the stars and the game turn good behaviour into small wins she can see, and the Friday report celebrates a good week or gently shows what to practise, never with punishment. A clear routine she looks forward to does the disciplining for us.
 
-<a href="https://ankitkatiyar567.github.io/ihaaya/"><img src="https://img.shields.io/badge/Open_the_app-8B5CF6?style=flat-square&logo=pwa&logoColor=white" alt="Open the app" /></a>
-<a href="https://github.com/ankitkatiyar567/ihaaya"><img src="https://img.shields.io/badge/Source-181717?style=flat-square&logo=github&logoColor=white" alt="Source code" /></a>
+📚 *Kids Story Buddy, my earlier voice story app for kids, is now part of Ihaaya: its stories live on as Ihaaya's bedtime stories.*
+
+<a href="https://ihaaya.kidsmemocuddle.com/"><img src="https://img.shields.io/badge/Open_the_app-8B5CF6?style=flat-square&logo=pwa&logoColor=white" alt="Open the app" /></a>
+
+### 🧸 [Kids Memo Cuddle](https://kidsmemocuddle.com/)
+
+🔗 **[kidsmemocuddle.com](https://kidsmemocuddle.com/)**
+
+The website of Kids Memo Cuddle, a small handmade business in Jyväskylä, Finland, that turns cherished clothes into memory keepsakes: soft toys, cushions, quilts and embroidered gifts. A fast, mobile‑first single page with a gallery of real creations, prices and a contact form. It is also Ihaaya's home on the web.
+
+<a href="https://kidsmemocuddle.com/"><img src="https://img.shields.io/badge/Visit_the_site-D97757?style=flat-square&logo=googlechrome&logoColor=white" alt="Visit the site" /></a>
 
 #### More
 
-- **📚 [Kids Story Buddy](https://github.com/ankitkatiyar567/kids-story-buddy)**<br/>A voice‑driven choose‑your‑own‑adventure story app for kids, in English, Hindi and Finnish.
 - **🌐 [Portfolio](https://ankitkatiyar567.github.io)**<br/>My AI‑themed CV and portfolio: projects, writing and the way I work with agents.
 
 ## 🧰 Stack
